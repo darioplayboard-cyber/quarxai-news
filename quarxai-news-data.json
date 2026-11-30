@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "entries": [
     {
       "id": "2026-07-28",
@@ -1343,6 +1343,87 @@
         "our_response": {
           "heading": "What we're doing at MindBridge",
           "body": "Regulation is converging on one point: sycophancy and simulated relationships with minors are no longer just a design question, they are a legal one. At MindBridge we see the extra time in New York as a chance to get the teen experience right, not as a reason to delay it. We keep reviewing how Valentina converses so she offers support without flattery, without fostering dependence, and always pointing toward trusted people and professionals."
+        }
+      }
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "period": "23–30 de noviembre, 2026",
+      "title": "42 fiscales generales se oponen a la subasta de los chats de Character.AI, y la GAO advierte que la FDA no autorizó ningún chatbot de salud mental",
+      "dek": "Resumen semanal de QuarxAI sobre regulación, competencia e incidentes de seguridad en IA aplicada a bienestar emocional.",
+      "sections": [
+        {
+          "heading": "Regulación",
+          "body": "El 20 de noviembre, la Oficina de Rendición de Cuentas del Gobierno de EE.UU. (GAO) publicó un informe breve sobre chatbots y salud mental. Señala que la FDA no autorizó ningún chatbot de IA para atención de salud mental, que la complacencia de estos sistemas puede reforzar delirios o autolesiones y que algunas salvaguardas pueden no ser eficaces. Mientras tanto, se acerca el 1 de enero de 2027, cuando empiezan a regir las leyes de chatbots de compañía de Connecticut, Colorado, Oregon y Washington, entre otras. La de Connecticut es de las más estrictas: exige avisos de que se trata de una IA al menos una vez por hora para menores y prohíbe ofrecerles servicios de salud mental salvo en casos muy acotados. El GUARD Act federal sigue sin votación en el pleno del Senado, y Oregon SB 1546 mantiene su vigencia desde el 1 de enero."
+        },
+        {
+          "heading": "Competidores",
+          "body": "La venta de los activos de Character.AI en quiebra llega a la subasta prevista para el 1 de diciembre en el tribunal de quiebras de Delaware. La única oferta revelada por la plataforma y los datos de usuarios es la oferta base de USD 10 millones de Smirks and Pangs Acquisition LLC, una sociedad creada el 13 de noviembre. Por separado, Disney ofreció USD 20 millones por una licencia no exclusiva de la tecnología y la propiedad intelectual, sin acceso a las conversaciones, y acordó contratar a la mayor parte del personal restante; ese acuerdo todavía no tiene aprobación judicial definitiva."
+        },
+        {
+          "heading": "Seguridad e incidentes",
+          "body": "Una coalición de 42 fiscales generales estatales pidió al tribunal que rechace la venta en su forma actual. Según sus presentaciones, el paquete incluye historiales de chat de más de 21 millones de cuentas de EE.UU., más de 2,1 millones de ellas registradas por menores, además de direcciones IP y otros datos. Los fiscales sostienen que Character.AI había prometido no vender esa información y que el comprador no estaría obligado a respetar su política de privacidad. El caso pone el foco en qué pasa con conversaciones emocionales sensibles cuando una empresa del rubro cierra."
+        },
+        {
+          "heading": "Mercado e inversión",
+          "body": "El mismo informe de la GAO aporta un dato de adopción: casi uno de cada cinco estadounidenses de entre 12 y 21 años dijo haber usado un chatbot de IA para pedir consejo sobre salud mental en 2025. La GAO también advierte que se necesitan más estudios de calidad sobre la eficacia de los chatbots diseñados para salud mental, y que dos empresas anunciaron una designación de la FDA para revisión acelerada que no garantiza una autorización futura."
+        }
+      ],
+      "our_response": {
+        "heading": "Qué estamos haciendo en MindBridge",
+        "body": "Las conversaciones que alguien comparte en un momento difícil merecen el mayor nivel de cuidado, también pensando en el largo plazo. En MindBridge trabajamos para que Valentina acompañe sin reemplazar a profesionales y derive siempre a personas y recursos de confianza. Estamos revisando la experiencia de cara a las leyes estatales que empiezan a regir en enero de 2027, con especial atención a los adolescentes."
+      },
+      "sources": [
+        {
+          "title": "Science & Tech Spotlight: AI Chatbots and Mental Health (GAO-27-109184)",
+          "url": "https://www.gao.gov/products/gao-27-109184"
+        },
+        {
+          "title": "Character.AI's plan to auction off users' private chats challenged by state AGs — TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+        },
+        {
+          "title": "Attorney General Bonta Opposes Asset Sale of Character.AI — California DOJ",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+        },
+        {
+          "title": "Connecticut Enacts Sweeping AI Law Covering Online Safety, AI Companions, and Employment AI — Morrison Foerster",
+          "url": "https://www.mofo.com/resources/insights/260608-connecticut-enacts-sweeping-ai-law"
+        },
+        {
+          "title": "What 12 State 'Companion Bot' Laws Demand of AI Providers — Tech Policy Press",
+          "url": "https://www.techpolicy.press/what-12-state-companion-bot-laws-demand-of-ai-providers/"
+        },
+        {
+          "title": "The Rest of the West: Oregon and Washington Build on California Chatbot Law — Future of Privacy Forum",
+          "url": "https://fpf.org/blog/the-rest-of-the-west-oregon-and-washington-build-on-california-chatbot-law/"
+        }
+      ],
+      "en": {
+        "title": "42 attorneys general oppose the auction of Character.AI's chats, and GAO notes the FDA has not authorized any mental health chatbot",
+        "dek": "QuarxAI's weekly roundup of regulation, competition, and safety incidents in AI applied to emotional wellbeing.",
+        "sections": [
+          {
+            "heading": "Regulation",
+            "body": "On November 20, the U.S. Government Accountability Office (GAO) published a brief on chatbots and mental health. It notes that the FDA has not authorized any AI chatbot for mental health care, that sycophancy in these systems can reinforce delusions or self-harm, and that some guardrails may not be effective. Meanwhile, January 1, 2027 is approaching, when companion chatbot laws in Connecticut, Colorado, Oregon, and Washington, among others, take effect. Connecticut's is among the strictest: it requires AI disclosures at least once an hour for minors and bars offering them mental health services outside narrow exceptions. The federal GUARD Act still has no floor vote in the Senate, and Oregon SB 1546 remains set to take effect on January 1."
+          },
+          {
+            "heading": "Competitors",
+            "body": "The sale of bankrupt Character.AI's assets heads to the auction scheduled for December 1 in Delaware bankruptcy court. The only disclosed bid for the platform and user data is the $10 million stalking-horse bid from Smirks and Pangs Acquisition LLC, an entity formed on November 13. Separately, Disney offered $20 million for a non-exclusive license to the technology and intellectual property, without access to user chats, and agreed to hire most of the remaining staff; that deal has not yet received final court approval."
+          },
+          {
+            "heading": "Safety & incidents",
+            "body": "A coalition of 42 state attorneys general asked the court to reject the sale in its current form. According to their filings, the package includes chat histories from more than 21 million U.S. accounts, more than 2.1 million of them registered to minors, plus IP addresses and other data. The attorneys general argue that Character.AI had promised not to sell this information and that the buyer would not be bound by its privacy policy. The case puts a spotlight on what happens to sensitive emotional conversations when a company in this space shuts down."
+          },
+          {
+            "heading": "Market & investment",
+            "body": "The same GAO brief offers an adoption data point: nearly one in five Americans aged 12 to 21 reported using an AI chatbot for mental health advice in 2025. GAO also cautions that more high-quality studies are needed on the efficacy of purpose-built mental health chatbots, and that two companies have advertised an FDA designation for accelerated review that does not guarantee future authorization."
+          }
+        ],
+        "our_response": {
+          "heading": "What we're doing at MindBridge",
+          "body": "The conversations people share in difficult moments deserve the highest level of care, including over the long term. At MindBridge, we work so that Valentina offers support without replacing professionals and always points people to trusted people and resources. We are reviewing the experience ahead of the state laws taking effect in January 2027, with particular attention to teens."
         }
       }
     }
