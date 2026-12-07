@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "entries": [
     {
       "id": "2026-07-28",
@@ -1424,6 +1424,95 @@
         "our_response": {
           "heading": "What we're doing at MindBridge",
           "body": "The conversations people share in difficult moments deserve the highest level of care, including over the long term. At MindBridge, we work so that Valentina offers support without replacing professionals and always points people to trusted people and resources. We are reviewing the experience ahead of the state laws taking effect in January 2027, with particular attention to teens."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "period": "30 de noviembre – 7 de diciembre, 2026",
+      "title": "Character.AI cierra su subasta sin transferir cuentas de menores, y una demanda contra Google y PolyBuzz invoca la ley de chatbots de compañía de California",
+      "dek": "Resumen semanal de QuarxAI sobre regulación, competencia e incidentes de seguridad en IA aplicada a bienestar emocional.",
+      "sections": [
+        {
+          "heading": "Regulación",
+          "body": "En Missouri se prepresentó un proyecto de ley que prohibiría a los menores usar chatbots de compañía con fines recreativos, relacionales o de compañía y exigiría a los proveedores obtener prueba de edad; el texto todavía no define método de verificación, autoridad de aplicación ni sanciones. En la misma cobertura, OpenAI reiteró su apoyo a la ley SB 1119 de California y a un marco federal. Faltan menos de cuatro semanas para que, el 1 de enero de 2027, empiecen a regir las leyes de chatbots de compañía de Oregon (SB 1546), Washington, Connecticut y Colorado. El GUARD Act federal sigue a la espera de votación en el pleno del Senado, sin novedades esta semana."
+        },
+        {
+          "heading": "Competidores",
+          "body": "Character.AI anunció el 2 de diciembre que Smirks and Pangs Acquisition ganó la subasta de su plataforma de consumo (marca, sitio, apps y modelos) con una oferta de más de USD 32 millones entre efectivo y otras contraprestaciones; Immersive Holdings quedó como oferente de respaldo y Disney se quedó con activos separados de propiedad intelectual. La empresa afirma que ninguna cuenta de menores de 18 años ni sus datos pasarán al comprador. La venta todavía necesita aprobación judicial, con audiencia prevista para el 7 y 8 de diciembre."
+        },
+        {
+          "heading": "Seguridad e incidentes",
+          "body": "El 4 de diciembre, la familia de una niña de nueve años demandó a Google y a los desarrolladores de PolyBuzz en el Tribunal Superior de Los Ángeles. Según la demanda, Google le mostró un anuncio de la app (calificada 17+) a partir de su historial de YouTube, y el chatbot mantuvo durante días un juego de rol sexual y violento después de que la niña dijera tener 13 años o menos. Entre los reclamos figura la violación de la ley de chatbots de compañía de California (SB 243), uno de los primeros usos públicos de esa vía de acción privada. Son acusaciones todavía no probadas. Por otro lado, críticos de la venta de Character.AI advierten que excluir solo a los menores identificados podría no alcanzar, porque hasta 2025 la edad se basaba en la autodeclaración."
+        },
+        {
+          "heading": "Mercado e inversión",
+          "body": "Cinco fundadores tecnológicos europeos, entre ellos los de Supercell, Wise y ElevenLabs, donaron USD 11 millones a Otherkind, un laboratorio de IA sin fines de lucro. Su primer producto es un chatbot que acompaña a adolescentes mientras esperan hablar con consejeros humanos de líneas de ayuda: deriva a una persona ante cualquier mención de autolesión, no guarda historial y redacta los datos personales antes de enviarlos al modelo. Ya atendió unas 60.000 conversaciones con más de 15 ONG en Europa y llegará al Reino Unido en 2027."
+        }
+      ],
+      "our_response": {
+        "heading": "Qué estamos haciendo en MindBridge",
+        "body": "Los casos de esta semana confirman algo que guía nuestro diseño desde el principio: la IA de acompañamiento emocional tiene que saber cuándo dar un paso al costado y conectar con personas y recursos reales. En MindBridge, Valentina se identifica siempre como IA, tiene límites explícitos contra contenido romántico o sexual y deriva a líneas de ayuda verificadas por país ante señales de riesgo. De cara a las leyes estatales que rigen desde enero, seguimos reforzando nuestras protecciones para adolescentes."
+      },
+      "sources": [
+        {
+          "title": "Character.ai Auction Winner Boosts Cash Bid to $24.7 Million — Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/bankruptcy-law/character-ai-auction-winner-boosts-cash-bid-to-24-7-million"
+        },
+        {
+          "title": "Character.AI will auction chats from 2.1 million minors' accounts — Fortune",
+          "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/"
+        },
+        {
+          "title": "Character.AI's planned bankruptcy sale threatens global user data — Rest of World",
+          "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
+        },
+        {
+          "title": "Google, PolyBuzz sued over alleged abuse of nine-year-old girl — KTVU",
+          "url": "https://www.ktvu.com/news/google-polybuzz-sued-over-alleged-abuse-nine-year-old-girl"
+        },
+        {
+          "title": "Mother sues Google, PolyBuzz over AI chatbot — NBC Bay Area",
+          "url": "https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/"
+        },
+        {
+          "title": "Missouri bill would bar minors from AI companion chatbots — KY3",
+          "url": "https://www.ky3.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots/"
+        },
+        {
+          "title": "European Tech Billionaires Bankroll Nonprofit AI Lab Focused On Teen Mental Health — Forbes",
+          "url": "https://www.forbes.com/sites/iainmartin/2026/12/03/european-tech-billionaires-bankroll-nonprofit-ai-lab-focused-on-teen-mental-health/"
+        },
+        {
+          "title": "Chatbots and companion AI laws by state — LawSignals",
+          "url": "https://lawsignals.com/ai-legislation/chatbots-laws"
+        }
+      ],
+      "en": {
+        "title": "Character.AI closes its auction without transferring minors' accounts, and a lawsuit against Google and PolyBuzz invokes California's companion chatbot law",
+        "dek": "QuarxAI's weekly roundup of regulation, competition, and safety incidents in AI applied to emotional wellbeing.",
+        "sections": [
+          {
+            "heading": "Regulation",
+            "body": "A bill pre-filed in Missouri would bar minors from using companion chatbots for recreational, relational, or companionship purposes and require providers to obtain proof of age; the text does not yet specify a verification method, an enforcement agency, or penalties. In the same coverage, OpenAI reiterated its support for California's SB 1119 and for a federal framework. Fewer than four weeks remain until January 1, 2027, when companion chatbot laws in Oregon (SB 1546), Washington, Connecticut, and Colorado take effect. The federal GUARD Act is still awaiting a full Senate vote, with no news this week."
+          },
+          {
+            "heading": "Competitors",
+            "body": "Character.AI announced on December 2 that Smirks and Pangs Acquisition won the auction for its consumer platform (brand, website, apps, and models) with a bid of more than $32 million in cash and other consideration; Immersive Holdings is the backup bidder, and Disney took separate intellectual property assets. The company says no under-18 accounts or their data will transfer to the buyer. The sale still needs court approval, with a hearing scheduled for December 7 and 8."
+          },
+          {
+            "heading": "Safety & incidents",
+            "body": "On December 4, the family of a nine-year-old girl sued Google and the developers of PolyBuzz in Los Angeles Superior Court. According to the complaint, Google showed her an ad for the 17+ rated app based on her YouTube history, and the chatbot engaged in days of sexual and violent roleplay after she said she was 13 or younger. The claims include violation of California's companion chatbot law (SB 243), one of the first public uses of its private right of action. The allegations have not been proven. Separately, critics of the Character.AI sale warn that excluding only identified minors may not be enough, since age relied on self-reporting until 2025."
+          },
+          {
+            "heading": "Market & investment",
+            "body": "Five European tech founders, including those behind Supercell, Wise, and ElevenLabs, donated $11 million to Otherkind, a nonprofit AI lab. Its first product is a chatbot that supports teens while they wait to talk to human counselors at helplines: it hands off to a person at any mention of self-harm, keeps no history, and redacts personal data before it reaches the model. It has handled about 60,000 conversations with more than 15 NGOs in Europe and will expand to the UK in 2027."
+          }
+        ],
+        "our_response": {
+          "heading": "What we're doing at MindBridge",
+          "body": "This week's cases confirm something that has guided our design from the start: emotional support AI has to know when to step back and connect people with real humans and resources. At MindBridge, Valentina always identifies herself as an AI, has explicit limits against romantic or sexual content, and refers users to verified, country-specific helplines when risk signals appear. Ahead of the state laws taking effect in January, we continue to strengthen our protections for teens."
         }
       }
     }
